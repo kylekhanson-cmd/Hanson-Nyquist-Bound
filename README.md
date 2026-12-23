@@ -8,7 +8,7 @@ Open-source schematics, configuration parameters, and core timing blueprints for
 Copyright (c) 2026 Kyle Hanson. All rights reserved.
 
 Owner: Kyle Hanson, Delta, BC, Canada
-Contact for commercial licensing: [put your email here]
+Contact for commercial licensing: kylekhanson@gmail.com
 
 This project is dual-licensed. You must choose ONE:
 
