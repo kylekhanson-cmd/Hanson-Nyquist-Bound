@@ -3,15 +3,44 @@
 
 Open-source schematics, configuration parameters, and core timing blueprints for deterministic, bare-metal computing nodes. 
 
-## ⚖️ Legal Status & Licensing
+## Legal Status & Licensing
+
 Copyright (c) 2026 Kyle Hanson. All rights reserved.
-This software and its architectural specifications are licensed under the **GNU General Public License v3.0 (GPLv3)**. 
 
-### Strict Copyleft Protection:
-* **Attribution Required**: You must prominently credit Kyle Hanson and the #HansonLattice movement.
-* **Open Derivatives**: Any modifications, cloud routing layers, or hardware adaptations must be made fully open-source under identical terms.
-* **No Closed Rebranding**: Commercial cloud providers are legally prohibited from absorbing this code into proprietary, closed-source subscription platforms.
+Owner: Kyle Hanson, Delta, BC, Canada
+Contact for commercial licensing: [put your email here]
 
+This project is dual-licensed. You must choose ONE:
+
+### Option 1 - Community License: AGPL-3.0
+
+Free for education, homes, non-commercial, and open-source projects.
+
+If you use this code under AGPL-3.0, you must:
+- Keep this copyright notice
+- Credit Kyle Hanson and Hanson Lattice
+- Open-source your full stack that touches this code under AGPL-3.0
+- Share your modifications under the same terms
+
+This is the default license if you do not have a commercial license.
+
+### Option 2 - Commercial License: Closed-Source Use
+
+Closed-source commercial use requires a separate written commercial license from Kyle Hanson.
+
+This includes, but is not limited to:
+- Smart homes / automation products
+- Commercial products, cloud services, vehicles, robots
+- Any product you sell where you do NOT open-source your full stack
+
+No closed-source derivative is allowed without a commercial license from Kyle Hanson.
+
+Commercial license fees fund the Hanson Lattice charitable work that donates nodes to schools.
+
+To request a commercial license, contact Kyle Hanson at [put your email here].
+
+---
+No other license applies. GPLv3, Commons Clause, and prior conflicting license language are superseded by this dual-license as of Dec 22, 2026.
 ---
 
 ## 🔬 Core Mathematical Underpinnings
